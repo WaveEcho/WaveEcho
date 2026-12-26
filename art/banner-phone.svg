@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 378" width="440" height="378" role="img">
+<title>WAVEECHO, written in characters, rising out of noise</title>
+<style>
+text { font: 600 14.4px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; text-anchor: middle }
+@keyframes flick { 0%, 100% { opacity: 1 } 50% { opacity: .15 } }
+@keyframes rise { from { opacity: 0 } to { opacity: 1 } }
+@keyframes odd { 0%, 70%, 100% { opacity: 1 } 80% { opacity: .2 } 90% { opacity: 1 } }
+.n { animation: flick 2.4s steps(3) infinite }
+.s { animation: rise .7s steps(4) both }
+.o { animation: odd 4s 5s infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect width="440" height="378" rx="10" fill="#101113"/>
+<g fill="#4A4E57" class="n" style="animation-delay:-0.0s">
+<text x="75 165 345" y="13.32">.:&#x27;</text>
+<text x="165 195 305" y="31.32">:..</text>
+<text x="355" y="67.32">.</text>
+<text x="315" y="85.32">:</text>
+<text x="55" y="103.32">&#x27;</text>
+<text x="365" y="121.32">.</text>
+<text x="225" y="157.32">:</text>
+<text x="105 245 415 435" y="175.32">.:.:</text>
+<text x="25 115 275 435" y="193.32">+&#x27;..</text>
+<text x="185 215" y="247.32">..</text>
+<text x="25 255 285" y="265.32">+&#x27;.</text>
+<text x="65 275" y="283.32">..</text>
+<text x="285" y="301.32">.</text>
+<text x="55 395" y="319.32">..</text>
+<text x="125" y="337.32">:</text>
+</g>
+<g fill="#4A4E57" class="n" style="animation-delay:-0.6s">
+<text x="25 35 135 205 275 305" y="13.32">+:&#x27;..:</text>
+<text x="315 345 365 415" y="31.32">....</text>
+<text x="215 275 285" y="49.32">.:+</text>
+<text x="65 125 435" y="67.32">..:</text>
+<text x="175 265" y="85.32">&#x27;:</text>
+<text x="15 125 405" y="103.32">&#x27;.+</text>
+<text x="55 225 385" y="121.32">...</text>
+<text x="225 275" y="139.32">..</text>
+<text x="165 285" y="157.32">&#x27;&#x27;</text>
+<text x="35 255 265 355" y="175.32">+.:.</text>
+<text x="55" y="211.32">&#x27;</text>
+<text x="105" y="247.32">&#x27;</text>
+<text x="365" y="265.32">.</text>
+<text x="175 435" y="319.32">:.</text>
+</g>
+<g fill="#4A4E57" class="n" style="animation-delay:-1.2s">
+<text x="55 85 155 405" y="31.32">&#x27;..&#x27;</text>
+<text x="225" y="49.32">.</text>
+<text x="185" y="67.32">.</text>
+<text x="65 385 395" y="85.32">.:.</text>
+<text x="325" y="103.32">.</text>
+<text x="425" y="121.32">.</text>
+<text x="185 325 355" y="139.32">.&#x27;.</text>
+<text x="215 235" y="157.32">..</text>
+<text x="65 225 315 335 375 385" y="175.32">.:..+.</text>
+<text x="335" y="193.32">.</text>
+<text x="5 285" y="211.32">.:</text>
+<text x="205 255 265 325" y="229.32">.&#x27;&#x27;+</text>
+<text x="115 155" y="247.32">.&#x27;</text>
+<text x="215" y="265.32">&#x27;</text>
+<text x="85 185 225" y="283.32">.&#x27;.</text>
+<text x="5 25 415" y="301.32">:..</text>
+<text x="5 85 155 265 275 315 335 385" y="319.32">&#x27;.:..::+</text>
+<text x="95 345" y="337.32">.&#x27;</text>
+</g>
+<g fill="#4A4E57" class="n" style="animation-delay:-1.8s">
+<text x="85" y="13.32">.</text>
+<text x="15" y="31.32">:</text>
+<text x="415" y="49.32">.</text>
+<text x="75 255 275" y="67.32">.&#x27;.</text>
+<text x="75 215" y="85.32">::</text>
+<text x="285" y="103.32">.</text>
+<text x="215 325" y="121.32">:.</text>
+<text x="235" y="139.32">&#x27;</text>
+<text x="305" y="157.32">.</text>
+<text x="15 45 205" y="175.32">&#x27;&#x27;.</text>
+<text x="125 415" y="193.32">&#x27;.</text>
+<text x="25 265" y="211.32">+.</text>
+<text x="5 175" y="229.32">.&#x27;</text>
+<text x="365 425" y="247.32">..</text>
+<text x="195 265" y="265.32">..</text>
+<text x="125" y="283.32">:</text>
+<text x="115 135" y="301.32">..</text>
+<text x="15 235" y="319.32">.&#x27;</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:0.6s">
+<text x="245" y="49.32">#</text>
+<text x="305 345" y="85.32">##</text>
+<text x="185 195 375" y="103.32">%%#</text>
+<text x="335" y="121.32">#</text>
+<text x="295" y="139.32">#</text>
+<text x="185 195 245" y="193.32">@#%</text>
+<text x="245 335 395" y="211.32">###</text>
+<text x="135" y="265.32">#</text>
+<text x="135 405" y="283.32">##</text>
+<text x="155 305 345 365" y="301.32">####</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:0.6s">
+<text x="105" y="49.32">#</text>
+<text x="35" y="103.32">#</text>
+<text x="45" y="121.32">#</text>
+<text x="95" y="157.32">#</text>
+<text x="55 105" y="193.32">##</text>
+<text x="35" y="229.32">@</text>
+<text x="45" y="247.32">#</text>
+<text x="35 65" y="301.32">##</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:1.0s">
+<text x="365" y="49.32">#</text>
+<text x="145" y="67.32">#</text>
+<text x="135" y="85.32">#</text>
+<text x="145" y="103.32">@</text>
+<text x="195 255 285" y="121.32">#%#</text>
+<text x="335" y="139.32">#</text>
+<text x="275 365" y="157.32">@#</text>
+<text x="165 385 395" y="193.32">#@%</text>
+<text x="235" y="211.32">%</text>
+<text x="405" y="265.32">#</text>
+<text x="235" y="283.32">#</text>
+<text x="165" y="301.32">%</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:1.0s">
+<text x="35" y="49.32">%</text>
+<text x="105" y="103.32">#</text>
+<text x="95 105" y="121.32">##</text>
+<text x="105" y="139.32">%</text>
+<text x="85" y="157.32">#</text>
+<text x="65" y="247.32">#</text>
+<text x="55 75" y="301.32">#@</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:1.4s">
+<text x="145 385" y="49.32">##</text>
+<text x="235" y="67.32">#</text>
+<text x="235" y="85.32">#</text>
+<text x="155 235 245 295 305" y="103.32">%###@</text>
+<text x="145" y="121.32">#</text>
+<text x="145 195 255" y="139.32">%%@</text>
+<text x="235" y="193.32">#</text>
+<text x="345" y="211.32">#</text>
+<text x="405" y="229.32">#</text>
+<text x="295" y="247.32">#</text>
+<text x="235 345" y="265.32">@#</text>
+<text x="295" y="301.32">@</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:1.4s">
+<text x="45" y="49.32">#</text>
+<text x="35" y="67.32">#</text>
+<text x="35" y="85.32">#</text>
+<text x="35" y="121.32">#</text>
+<text x="65 95" y="139.32">##</text>
+<text x="85 95" y="193.32">##</text>
+<text x="45" y="211.32">#</text>
+<text x="55" y="247.32">#</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:1.8s">
+<text x="335" y="49.32">#</text>
+<text x="195 345" y="67.32">%#</text>
+<text x="385" y="103.32">#</text>
+<text x="205" y="121.32">#</text>
+<text x="135" y="139.32">#</text>
+<text x="335 395" y="157.32">##</text>
+<text x="175 295 365" y="193.32">%%#</text>
+<text x="135 395" y="229.32">#@</text>
+<text x="135 255" y="247.32">##</text>
+<text x="205" y="301.32">@</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:1.8s">
+<text x="45 105" y="67.32">##</text>
+<text x="45" y="103.32">#</text>
+<text x="55" y="157.32">#</text>
+<text x="45" y="193.32">#</text>
+<text x="85" y="247.32">#</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:2.2s">
+<text x="245 305" y="67.32">##</text>
+<text x="245 335" y="85.32">##</text>
+<text x="345" y="103.32">#</text>
+<text x="135 295" y="121.32">##</text>
+<text x="195 205 385" y="157.32">###</text>
+<text x="145 305 345 355" y="193.32">####</text>
+<text x="295" y="229.32">@</text>
+<text x="245 345 405" y="247.32">###</text>
+<text x="305 395" y="265.32">##</text>
+<text x="345 395" y="283.32">##</text>
+<text x="145 385" y="301.32">##</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:2.2s">
+<text x="105" y="85.32">#</text>
+<text x="65 75" y="103.32">%#</text>
+<text x="35 45 75" y="139.32">@##</text>
+<text x="75" y="193.32">#</text>
+<text x="45" y="283.32">#</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:2.6s">
+<text x="175 185 305" y="49.32">%##</text>
+<text x="195" y="85.32">#</text>
+<text x="205 365" y="103.32">#%</text>
+<text x="345" y="121.32">#</text>
+<text x="265" y="157.32">@</text>
+<text x="375" y="193.32">#</text>
+<text x="295" y="211.32">#</text>
+<text x="305" y="229.32">#</text>
+<text x="145" y="247.32">#</text>
+<text x="145 295" y="283.32">##</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:2.6s">
+<text x="95" y="85.32">#</text>
+<text x="85" y="139.32">#</text>
+<text x="45" y="229.32">#</text>
+<text x="75" y="247.32">#</text>
+<text x="105" y="301.32">#</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:3.0s">
+<text x="195 375 395" y="49.32">###</text>
+<text x="335" y="67.32">#</text>
+<text x="145 295" y="85.32">##</text>
+<text x="175 355" y="103.32">%#</text>
+<text x="245" y="121.32">#</text>
+<text x="135 145 375" y="157.32">###</text>
+<text x="155" y="193.32">#</text>
+<text x="235" y="247.32">#</text>
+<text x="335" y="265.32">#</text>
+<text x="245" y="283.32">#</text>
+<text x="395" y="301.32">#</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:3.0s">
+<text x="95" y="67.32">#</text>
+<text x="45" y="85.32">#</text>
+<text x="55" y="139.32">%</text>
+<text x="65" y="193.32">#</text>
+<text x="35" y="247.32">%</text>
+<text x="35" y="265.32">#</text>
+<text x="35" y="283.32">#</text>
+<text x="45" y="301.32">%</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:3.4s">
+<text x="165 295" y="49.32">#@</text>
+<text x="165 335" y="103.32">##</text>
+<text x="245 285" y="139.32">##</text>
+<text x="355 405" y="157.32">#@</text>
+<text x="205" y="193.32">#</text>
+<text x="305 405" y="211.32">##</text>
+<text x="145 235 345" y="229.32">###</text>
+<text x="395" y="247.32">#</text>
+<text x="145 245" y="265.32">##</text>
+<text x="305" y="283.32">#</text>
+<text x="185 235" y="301.32">##</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:3.4s">
+<text x="95" y="49.32">#</text>
+<text x="65" y="121.32">#</text>
+<text x="45" y="157.32">#</text>
+<text x="35" y="193.32">#</text>
+<text x="95" y="301.32">#</text>
+</g>
+<g fill="#F3F3F4" class="s" style="animation-delay:3.8s">
+<text x="155 235 345 355 405" y="49.32">#%%#@</text>
+<text x="135 205 295" y="67.32">###</text>
+<text x="205" y="85.32">#</text>
+<text x="135" y="103.32">#</text>
+<text x="205 345" y="139.32">##</text>
+<text x="345" y="157.32">#</text>
+<text x="135 145" y="211.32">%#</text>
+<text x="245 335" y="229.32">%#</text>
+<text x="265 305 335" y="247.32">@##</text>
+<text x="295" y="265.32">#</text>
+<text x="335" y="283.32">#</text>
+<text x="175 195 245 355 375" y="301.32">#####</text>
+</g>
+<g fill="#FC0030" class="s" style="animation-delay:3.8s">
+<text x="95" y="103.32">#</text>
+<text x="75" y="121.32">@</text>
+<text x="35" y="211.32">#</text>
+<text x="45" y="265.32">#</text>
+<text x="85" y="301.32">#</text>
+</g>
+<g fill="#FC6000" class="o">
+<text x="275 285" y="247.32">?!</text>
+</g>
+<g fill="#A3A7AE">
+<text x="75 85 95 115 125 135 155 175 185 195 215 225 235 245 255 275 285 295 305 315 335 345 355" y="355.32">2.4GHz|onethinglooksodd</text>
+</g>
+</svg>
