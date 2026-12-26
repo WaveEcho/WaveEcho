@@ -2,131 +2,99 @@
 <title>From volts to words: volts, bits, packets, meaning, words</title>
 <style>
 text { font: 600 16px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; text-anchor: middle }
-@keyframes on { 0% { opacity: 0 } 2%, 18% { opacity: 1 } 22%, 100% { opacity: 0 } }
-.on { opacity: 0; animation: on 10s infinite }
+@keyframes red { 2%, 18% { fill: #FC0030 } 22%, 100% { fill: var(--rest) } }
+@keyframes lit { 2%, 18% { fill: #F3F3F4 } 22%, 100% { fill: var(--rest) } }
+.red { animation: red 10s infinite }
+.lit { animation: lit 10s infinite }
 @keyframes run { to { transform: translateX(825px) } }
 .run { animation: run 10s steps(75) infinite }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 <rect width="880" height="240" rx="10" fill="#101113"/>
-<g fill="#F3F3F4">
+<g fill="#F3F3F4" class="red" style="animation-delay:0s;--rest:#F3F3F4">
 <text x="27.5 38.5 49.5 60.5 71.5" y="34.8">VOLTS</text>
 </g>
+<g fill="#A3A7AE" class="lit" style="animation-delay:0s;--rest:#A3A7AE">
+<text x="38.5 49.5 60.5 126.5 137.5" y="74.8">.-..-</text>
+<text x="27.5 71.5 115.5" y="94.8">/\/</text>
+<text x="82.5 93.5 104.5" y="114.8">&#x27;-&#x27;</text>
+</g>
+<g fill="#4A4E57" class="red" style="animation-delay:0s;--rest:#4A4E57">
+<text x="159.5 170.5 181.5" y="94.8">--&gt;</text>
+</g>
 <g fill="#A3A7AE">
-<text x="38.5 49.5 60.5 104.5 115.5 126.5" y="74.8">.-..-.</text>
-<text x="27.5 71.5 93.5 137.5" y="94.8">/\/\</text>
-<text x="82.5" y="114.8">&#x27;</text>
 <text x="27.5 38.5 49.5 60.5 71.5 82.5 93.5" y="154.8">sensors</text>
 <text x="27.5 38.5" y="174.8">RF</text>
 </g>
-<g fill="#4A4E57">
-<text x="159.5 170.5 181.5" y="94.8">--&gt;</text>
-</g>
 <g fill="#FC6000">
 </g>
-<g fill="#FC0030" class="on" style="animation-delay:0s">
-<text x="27.5 38.5 49.5 60.5 71.5" y="34.8">VOLTS</text>
-<text x="159.5 170.5 181.5" y="94.8">--&gt;</text>
-</g>
-<g fill="#F3F3F4" class="on" style="animation-delay:0s">
-<text x="38.5 49.5 60.5 104.5 115.5 126.5" y="74.8">.-..-.</text>
-<text x="27.5 71.5 93.5 137.5" y="94.8">/\/\</text>
-<text x="82.5" y="114.8">&#x27;</text>
-</g>
-<g fill="#F3F3F4">
+<g fill="#F3F3F4" class="red" style="animation-delay:2s;--rest:#F3F3F4">
 <text x="203.5 214.5 225.5 236.5" y="34.8">BITS</text>
 </g>
-<g fill="#A3A7AE">
+<g fill="#A3A7AE" class="lit" style="animation-delay:2s;--rest:#A3A7AE">
 <text x="214.5 258.5 269.5 280.5" y="74.8">____</text>
 <text x="203.5 225.5 247.5 291.5" y="94.8">||||</text>
 <text x="203.5 225.5 236.5 247.5 291.5 302.5 313.5" y="114.8">||_||__</text>
+</g>
+<g fill="#4A4E57" class="red" style="animation-delay:2s;--rest:#4A4E57">
+<text x="335.5 346.5 357.5" y="94.8">--&gt;</text>
+</g>
+<g fill="#A3A7AE">
 <text x="203.5 214.5 225.5 236.5 247.5 258.5 269.5 280.5" y="154.8">firmware</text>
 <text x="203.5 214.5 225.5 236.5 247.5 258.5 269.5" y="174.8">control</text>
 </g>
-<g fill="#4A4E57">
-<text x="335.5 346.5 357.5" y="94.8">--&gt;</text>
-</g>
 <g fill="#FC6000">
 </g>
-<g fill="#FC0030" class="on" style="animation-delay:2s">
-<text x="203.5 214.5 225.5 236.5" y="34.8">BITS</text>
-<text x="335.5 346.5 357.5" y="94.8">--&gt;</text>
-</g>
-<g fill="#F3F3F4" class="on" style="animation-delay:2s">
-<text x="214.5 258.5 269.5 280.5" y="74.8">____</text>
-<text x="203.5 225.5 247.5 291.5" y="94.8">||||</text>
-<text x="203.5 225.5 236.5 247.5 291.5 302.5 313.5" y="114.8">||_||__</text>
-</g>
-<g fill="#F3F3F4">
+<g fill="#F3F3F4" class="red" style="animation-delay:4s;--rest:#F3F3F4">
 <text x="379.5 390.5 401.5 412.5 423.5 434.5 445.5" y="34.8">PACKETS</text>
 </g>
-<g fill="#A3A7AE">
+<g fill="#A3A7AE" class="lit" style="animation-delay:4s;--rest:#A3A7AE">
 <text x="379.5 390.5 401.5 412.5 423.5 434.5 445.5 456.5 467.5 478.5 489.5" y="74.8">+---+-----+</text>
 <text x="379.5 390.5 401.5 423.5 445.5 456.5 467.5 478.5 489.5" y="94.8">|ID|DATA|</text>
 <text x="379.5 390.5 401.5 412.5 423.5 434.5 445.5 456.5 467.5 478.5 489.5" y="114.8">+---+-----+</text>
+</g>
+<g fill="#4A4E57" class="red" style="animation-delay:4s;--rest:#4A4E57">
+<text x="511.5 522.5 533.5" y="94.8">--&gt;</text>
+</g>
+<g fill="#A3A7AE">
 <text x="379.5 390.5 401.5 412.5 423.5 445.5 456.5 467.5" y="154.8">fieldbus</text>
 <text x="379.5 390.5 401.5 412.5 423.5 434.5 445.5 456.5" y="174.8">wireless</text>
 </g>
-<g fill="#4A4E57">
-<text x="511.5 522.5 533.5" y="94.8">--&gt;</text>
-</g>
 <g fill="#FC6000">
 </g>
-<g fill="#FC0030" class="on" style="animation-delay:4s">
-<text x="379.5 390.5 401.5 412.5 423.5 434.5 445.5" y="34.8">PACKETS</text>
-<text x="511.5 522.5 533.5" y="94.8">--&gt;</text>
-</g>
-<g fill="#F3F3F4" class="on" style="animation-delay:4s">
-<text x="379.5 390.5 401.5 412.5 423.5 434.5 445.5 456.5 467.5 478.5 489.5" y="74.8">+---+-----+</text>
-<text x="379.5 390.5 401.5 423.5 445.5 456.5 467.5 478.5 489.5" y="94.8">|ID|DATA|</text>
-<text x="379.5 390.5 401.5 412.5 423.5 434.5 445.5 456.5 467.5 478.5 489.5" y="114.8">+---+-----+</text>
-</g>
-<g fill="#F3F3F4">
+<g fill="#F3F3F4" class="red" style="animation-delay:6s;--rest:#F3F3F4">
 <text x="555.5 566.5 577.5 588.5 599.5 610.5 621.5" y="34.8">MEANING</text>
 </g>
-<g fill="#A3A7AE">
+<g fill="#A3A7AE" class="lit" style="animation-delay:6s;--rest:#A3A7AE">
 <text x="555.5 577.5 599.5 621.5 643.5 665.5" y="74.8">......</text>
 <text x="555.5 577.5 599.5 643.5 665.5" y="94.8">.....</text>
 <text x="555.5 577.5 599.5 621.5 643.5 665.5" y="114.8">......</text>
+</g>
+<g fill="#4A4E57" class="red" style="animation-delay:6s;--rest:#4A4E57">
+<text x="687.5 698.5 709.5" y="94.8">--&gt;</text>
+</g>
+<g fill="#A3A7AE">
 <text x="555.5 566.5 577.5 588.5 599.5 610.5 621.5 632.5" y="154.8">software</text>
 <text x="555.5 566.5" y="174.8">AI</text>
-</g>
-<g fill="#4A4E57">
-<text x="687.5 698.5 709.5" y="94.8">--&gt;</text>
 </g>
 <g fill="#FC6000">
 <text x="621.5" y="94.8">!</text>
 </g>
-<g fill="#FC0030" class="on" style="animation-delay:6s">
-<text x="555.5 566.5 577.5 588.5 599.5 610.5 621.5" y="34.8">MEANING</text>
-<text x="687.5 698.5 709.5" y="94.8">--&gt;</text>
-</g>
-<g fill="#F3F3F4" class="on" style="animation-delay:6s">
-<text x="555.5 577.5 599.5 621.5 643.5 665.5" y="74.8">......</text>
-<text x="555.5 577.5 599.5 643.5 665.5" y="94.8">.....</text>
-<text x="555.5 577.5 599.5 621.5 643.5 665.5" y="114.8">......</text>
-</g>
-<g fill="#F3F3F4">
+<g fill="#F3F3F4" class="red" style="animation-delay:8s;--rest:#F3F3F4">
 <text x="731.5 742.5 753.5 764.5 775.5" y="34.8">WORDS</text>
 </g>
-<g fill="#A3A7AE">
+<g fill="#A3A7AE" class="lit" style="animation-delay:8s;--rest:#A3A7AE">
 <text x="731.5 742.5 753.5 764.5 775.5 786.5 797.5 808.5 819.5 830.5" y="74.8">.--------.</text>
 <text x="731.5 753.5 764.5 775.5 786.5 797.5 808.5 830.5" y="94.8">|hello.|</text>
 <text x="731.5 742.5 753.5 764.5 775.5 786.5 797.5 808.5 819.5 830.5" y="114.8">&#x27;-v------&#x27;</text>
+</g>
+<g fill="#4A4E57" class="red" style="animation-delay:8s;--rest:#4A4E57">
+</g>
+<g fill="#A3A7AE">
 <text x="731.5 742.5 753.5 764.5 775.5 786.5" y="154.8">people</text>
 <text x="731.5 742.5 753.5 764.5 775.5 786.5 797.5" y="174.8">stories</text>
 </g>
-<g fill="#4A4E57">
-</g>
 <g fill="#FC6000">
-</g>
-<g fill="#FC0030" class="on" style="animation-delay:8s">
-<text x="731.5 742.5 753.5 764.5 775.5" y="34.8">WORDS</text>
-</g>
-<g fill="#F3F3F4" class="on" style="animation-delay:8s">
-<text x="731.5 742.5 753.5 764.5 775.5 786.5 797.5 808.5 819.5 830.5" y="74.8">.--------.</text>
-<text x="731.5 753.5 764.5 775.5 786.5 797.5 808.5 830.5" y="94.8">|hello.|</text>
-<text x="731.5 742.5 753.5 764.5 775.5 786.5 797.5 808.5 819.5 830.5" y="114.8">&#x27;-v------&#x27;</text>
 </g>
 <g fill="#4A4E57">
 <text x="27.5 38.5 49.5 60.5 71.5 82.5 93.5 104.5 115.5 126.5 137.5 148.5 159.5 170.5 181.5 192.5 203.5 214.5 225.5 236.5 247.5 258.5 269.5 280.5 291.5 302.5 313.5 324.5 335.5 346.5 357.5 368.5 379.5 390.5 401.5 412.5 423.5 434.5 445.5 456.5 467.5 478.5 489.5 500.5 511.5 522.5 533.5 544.5 555.5 566.5 577.5 588.5 599.5 610.5 621.5 632.5 643.5 654.5 665.5 676.5 687.5 698.5 709.5 720.5 731.5 742.5 753.5 764.5 775.5 786.5 797.5 808.5 819.5 830.5 841.5 852.5" y="214.8">............................................................................</text>

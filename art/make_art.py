@@ -113,7 +113,7 @@ def banner(name, words, cols, rows, footer):
 
 
 STATIONS = [
-    ("VOLTS", [" .-.   .-. ", "/   \\ /   \\", "     '     "], "sensors", "RF"),
+    ("VOLTS", [" .-.     .-", "/   \\   /  ", "     '-'   "], "sensors", "RF"),
     ("BITS", [" _   ___   ", "| | |   |  ", "| |_|   |__"], "firmware", "control"),
     ("PACKETS", ["+---+-----+", "|ID | DATA|", "+---+-----+"], "field bus", "wireless"),
     ("MEANING", [". . . . . .", ". . . ! . .", ". . . . . ."], "software", "AI"),
@@ -124,18 +124,20 @@ STATIONS = [
 def chain(name, tall):
     """One pulse, five shapes: a station lights up as the pulse reaches it."""
     n, beat = len(STATIONS), 2
-    cols, rows = (36, 33) if tall else (80, 12)
+    cols, rows = (36, 32) if tall else (80, 12)
     g = Grid(cols, rows, 11, 20, "From volts to words: " + ", ".join(s[0].lower() for s in STATIONS))
     share = 100 / n
     g.css += [
-        f"@keyframes on {{ 0% {{ opacity: 0 }} 2%, {share - 2:g}% {{ opacity: 1 }} {share + 2:g}%, 100% {{ opacity: 0 }} }}",
-        f".on {{ opacity: 0; animation: on {n * beat}s infinite }}",
+        f"@keyframes red {{ 2%, {share - 2:g}% {{ fill: {RED} }} {share + 2:g}%, 100% {{ fill: var(--rest) }} }}",
+        f"@keyframes lit {{ 2%, {share - 2:g}% {{ fill: {INK} }} {share + 2:g}%, 100% {{ fill: var(--rest) }} }}",
+        f".red {{ animation: red {n * beat}s infinite }}",
+        f".lit {{ animation: lit {n * beat}s infinite }}",
     ]
     for i, (head, art, one, two) in enumerate(STATIONS):
         if tall:
             x, y = 3, 1 + i * 6
             side = {**write(x + 16, y + 2, one), **write(x + 16, y + 3, two)}
-            arrow = write(x + 5, y + 5, "|") if i < n - 1 else {}
+            arrow = {**write(x + 5, y + 4, "|"), **write(x + 5, y + 5, "v")} if i < n - 1 else {}
         else:
             x, y = 2 + i * 16, 1
             side = {**write(x, y + 6, one), **write(x, y + 7, two)}
@@ -144,20 +146,15 @@ def chain(name, tall):
         for r, line in enumerate(art):
             for cell, char in write(x, y + (1 if tall else 2) + r, line).items():
                 (mark if char == "!" else shape)[cell] = char
-        g.layer(title, INK)
-        g.layer({**shape, **side}, DIM)
-        g.layer(arrow, FAINT)
+        when = f"animation-delay:{i * beat}s;--rest:"
+        g.layer(title, INK, "red", when + INK)
+        g.layer(shape, DIM, "lit", when + DIM)
+        g.layer(arrow, FAINT, "red", when + FAINT)
+        g.layer(side, DIM)
         g.layer(mark, ORANGE)
-        when = f"animation-delay:{i * beat}s"
-        g.layer({**title, **arrow}, RED, "on", when)
-        g.layer(shape, INK, "on", when)
-    if tall:
-        g.layer(write(3, rows - 2, "." * (cols - 6)), FAINT)
-        track, y = cols - 6, rows - 2
-    else:
-        g.layer(write(2, rows - 2, "." * (cols - 4)), FAINT)
-        track, y = cols - 4, rows - 2
-    x = (cols - track) // 2
+    x, y = (3 if tall else 2), rows - 2
+    track = cols - 2 * x
+    g.layer(write(x, y, "." * track), FAINT)
     g.css += [
         f"@keyframes run {{ to {{ transform: translateX({(track - 1) * g.cw}px) }} }}",
         f".run {{ animation: run {n * beat}s steps({track - 1}) infinite }}",
